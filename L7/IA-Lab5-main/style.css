@@ -1,0 +1,41 @@
+h1 {
+	color: red;
+}
+h2{
+	color:green;
+}
+
+.text-center {
+	text-align: center;
+}
+#rounded-img {
+	border-radius:500px;
+}
+p {
+  font-family: impact;
+}
+
+table, td, th{
+border:3px solid blue;
+border-collapse: collapse;
+}
+h5 {
+text-decoration-line: underline;}
+
+ul{
+list-style-type: arrow;
+}
+
+a {
+  color: hotpink;
+  background-color: yellow;
+  font-weight: bold;
+}
+body {
+  background-color: lightblue;
+}
+
+h3{
+ color: lightblue;
+  text-shadow: 2px 2px 5px purple;
+}
